@@ -93,13 +93,19 @@ Use a CSV with one row per customer and a binary `churn` column (0 = retained, 1
 
 ## 9. GitHub publishing
 
+This project is already a Git repository, and `origin` is currently configured
+for `furqan934/customer_churn_decision_tree`. To publish it to a **new** GitHub
+repository, create an empty repository named `customer-churn-decision-tree`
+(do not initialize it with a README, license, or `.gitignore`), then update the
+existing remote and push:
+
 ```powershell
-git init
+git remote set-url origin https://github.com/YOUR_USERNAME/customer-churn-decision-tree.git
 git add .
-git commit -m "Build customer churn prediction mini project"
-git branch -M main
-git remote add origin https://github.com/YOUR_USERNAME/customer-churn-decision-tree.git
+git commit -m "Prepare customer churn decision tree project"
 git push -u origin main
 ```
 
-Create the repository on GitHub first, then replace `YOUR_USERNAME` with your GitHub username. Do not commit virtual environments, secrets, or private customer data.
+Replace `YOUR_USERNAME` with your GitHub username. This changes the local `origin`
+URL but does not push anything until you run the push command. Do not commit
+virtual environments, secrets, or private customer data.
